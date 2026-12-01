@@ -18,8 +18,8 @@ Total: **251,673** lines of code across **629** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 242,577 | 16,865 | 29,873 | 487 |
-| Protobuf | 9,002 | 1,629 | 1,734 | 133 |
+| Go | 242,577 | 16,890 | 29,873 | 487 |
+| Protobuf | 9,002 | 1,653 | 1,734 | 133 |
 | Bash | 87 | 20 | 17 | 4 |
 | Sh | 7 | 4 | 2 | 1 |
 | Markdown | 0 | 355 | 66 | 4 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0-rc.1` (2026-08-10)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 11 · **Open PRs**: 5 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1283
+- **Releases**: 37 · **Merged PRs**: 12 · **Open PRs**: 5 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1284
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 11 | 4 | 0 | 0 | 12 |
-| last60d | 2026-10-01 | 1 | 11 | 4 | 0 | 0 | 19 |
-| 90d | 2026-09-01 | 1 | 11 | 4 | 0 | 0 | 22 |
-| last180d | 2026-06-03 | 2 | 11 | 5 | 0 | 0 | 31 |
-| 360d | 2025-12-05 | 3 | 11 | 5 | 0 | 0 | 44 |
-| last720d | 2024-12-10 | 14 | 11 | 5 | 0 | 0 | 130 |
+| 30d | 2026-11-01 | 0 | 12 | 4 | 0 | 0 | 13 |
+| last60d | 2026-10-02 | 1 | 12 | 4 | 0 | 0 | 20 |
+| 90d | 2026-09-02 | 1 | 12 | 4 | 0 | 0 | 23 |
+| last180d | 2026-06-04 | 2 | 12 | 5 | 0 | 0 | 32 |
+| 360d | 2025-12-06 | 3 | 12 | 5 | 0 | 0 | 45 |
+| last720d | 2024-12-11 | 14 | 12 | 5 | 0 | 0 | 131 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:38:03Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:20:26Z._
