@@ -14,11 +14,11 @@ x install protobuf-go
 
 ## Code insight
 
-Total: **252,146** lines of code across **629** files in the top 5 languages.
+Total: **252,370** lines of code across **629** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 243,050 | 16,904 | 29,908 | 487 |
+| Go | 243,274 | 16,908 | 29,924 | 487 |
 | Protobuf | 9,002 | 1,653 | 1,734 | 133 |
 | Bash | 87 | 20 | 17 | 4 |
 | Sh | 7 | 4 | 2 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0-rc.1` (2026-08-10)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 3,369 · **Forks**: 484 · **Open issues**: 0 · **Contributors**: 70
+- **Stars**: 3,370 · **Forks**: 484 · **Open issues**: 0 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 19 · **Open PRs**: 5 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1291
+- **Releases**: 37 · **Merged PRs**: 21 · **Open PRs**: 5 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1294
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 19 | 4 | 0 | 0 | 20 |
-| last60d | 2026-10-03 | 1 | 19 | 4 | 0 | 0 | 27 |
-| 90d | 2026-09-03 | 1 | 19 | 4 | 0 | 0 | 30 |
-| last180d | 2026-06-05 | 2 | 19 | 5 | 0 | 0 | 39 |
-| 360d | 2025-12-07 | 3 | 19 | 5 | 0 | 0 | 52 |
-| last720d | 2024-12-12 | 14 | 19 | 5 | 0 | 0 | 134 |
+| 30d | 2026-11-04 | 0 | 21 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 1 | 21 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 1 | 21 | 4 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 2 | 21 | 5 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 3 | 21 | 5 | 0 | 0 | 0 |
+| last720d | 2024-12-14 | 14 | 21 | 5 | 0 | 0 | 137 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:45:29Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:09:29Z._
