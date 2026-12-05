@@ -1,47 +1,15 @@
-- repo: nix_stable_25_05
+- repo: aur
   srcname: protoc-gen-go
+  binname: protoc-gen-go
   visiblename: protoc-gen-go
-  version: 1.36.6
-  origversion: null
-  status: outdated
+  version: 1.36.12
+  origversion: 1.36.12-1
+  status: newest
   summary: Go support for Google's protocol buffers
   maintainers:
-    - johannes@js-webcoding.de
+    - vitaliikuzhdin@aur
   licenses:
     - BSD-3-Clause
-- repo: nix_stable_25_11
-  srcname: protoc-gen-go
-  visiblename: protoc-gen-go
-  version: 1.36.10
-  origversion: null
-  status: outdated
-  summary: Go support for Google's protocol buffers
-  maintainers:
-    - johannes@js-webcoding.de
-  licenses:
-    - BSD-3-Clause
-- repo: pkgsrc_current
-  srcname: devel/protobuf-go
-  binname: protobuf-go
-  visiblename: devel/protobuf-go
-  version: 1.34.1
-  origversion: 1.34.1nb24
-  status: outdated
-  summary: Protocol Buffers implementation in Go
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: slackbuilds
-  srcname: development/protoc-gen-go
-  visiblename: development/protoc-gen-go
-  version: 1.34.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - isaacyu@protonmail.com
-  categories:
-    - development
 - repo: alpine_edge
   subrepo: testing
   srcname: protoc-gen-go
@@ -87,18 +55,6 @@
     - BSD-3-Clause
   categories:
     - Development/Other
-- repo: aur
-  srcname: protoc-gen-go
-  binname: protoc-gen-go
-  visiblename: protoc-gen-go
-  version: 1.36.12
-  origversion: 1.36.12-1
-  status: newest
-  summary: Go support for Google's protocol buffers
-  maintainers:
-    - vitaliikuzhdin@aur
-  licenses:
-    - BSD-3-Clause
 - repo: aur
   srcname: protoc-gen-go-bin
   binname: protoc-gen-go-bin
@@ -179,12 +135,45 @@
     - johannes@js-webcoding.de
   licenses:
     - BSD-3-Clause
+- repo: nix_stable_25_05
+  srcname: protoc-gen-go
+  visiblename: protoc-gen-go
+  version: 1.36.6
+  origversion: null
+  status: outdated
+  summary: Go support for Google's protocol buffers
+  maintainers:
+    - johannes@js-webcoding.de
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_25_11
+  srcname: protoc-gen-go
+  visiblename: protoc-gen-go
+  version: 1.36.10
+  origversion: null
+  status: outdated
+  summary: Go support for Google's protocol buffers
+  maintainers:
+    - johannes@js-webcoding.de
+  licenses:
+    - BSD-3-Clause
 - repo: nix_stable_26_05
   srcname: protoc-gen-go
   visiblename: protoc-gen-go
   version: 1.36.11
   origversion: null
   status: outdated
+  summary: Go support for Google's protocol buffers
+  maintainers:
+    - johannes@js-webcoding.de
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: protoc-gen-go
+  visiblename: protoc-gen-go
+  version: 1.36.12
+  origversion: null
+  status: newest
   summary: Go support for Google's protocol buffers
   maintainers:
     - johannes@js-webcoding.de
@@ -241,3 +230,25 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
+- repo: pkgsrc_current
+  srcname: devel/protobuf-go
+  binname: protobuf-go
+  visiblename: devel/protobuf-go
+  version: 1.34.1
+  origversion: 1.34.1nb24
+  status: outdated
+  summary: Protocol Buffers implementation in Go
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: slackbuilds
+  srcname: development/protoc-gen-go
+  visiblename: development/protoc-gen-go
+  version: 1.34.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - isaacyu@protonmail.com
+  categories:
+    - development
