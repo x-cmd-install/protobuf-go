@@ -14,25 +14,15 @@ x install protobuf-go
 
 ## Code insight
 
-Total: **252,769** lines of code across **630** files in the top 5 languages.
+Total: **252,797** lines of code across **630** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 243,673 | 16,913 | 29,947 | 488 |
+| Go | 243,701 | 16,917 | 29,953 | 488 |
 | Protobuf | 9,002 | 1,653 | 1,734 | 133 |
 | Bash | 87 | 20 | 17 | 4 |
 | Sh | 7 | 4 | 2 | 1 |
 | Markdown | 0 | 355 | 66 | 4 |
-
-## OpenSSF Scorecard
-
-Overall score: **5.6 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **SAST** (0/10) — no SAST tool detected
 
 ## Source
 
@@ -43,7 +33,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0-rc.1` (2026-08-10)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +42,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 23 · **Open PRs**: 6 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1296
+- **Releases**: 37 · **Merged PRs**: 25 · **Open PRs**: 6 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 21 | 5 | 0 | 0 | 21 |
-| last60d | 2026-10-08 | 1 | 23 | 5 | 0 | 0 | 29 |
-| 90d | 2026-09-08 | 1 | 23 | 5 | 0 | 0 | 35 |
-| last180d | 2026-06-10 | 2 | 23 | 6 | 0 | 0 | 44 |
-| 360d | 2025-12-12 | 3 | 23 | 6 | 0 | 0 | 54 |
-| last720d | 2024-12-17 | 13 | 23 | 6 | 0 | 0 | 134 |
+| 30d | 2026-11-08 | 0 | 23 | 5 | 0 | 0 | 23 |
+| last60d | 2026-10-09 | 1 | 25 | 5 | 0 | 0 | 31 |
+| 90d | 2026-09-09 | 1 | 25 | 5 | 0 | 0 | 37 |
+| last180d | 2026-06-11 | 2 | 25 | 6 | 0 | 0 | 46 |
+| 360d | 2025-12-13 | 2 | 25 | 6 | 0 | 0 | 56 |
+| last720d | 2024-12-18 | 13 | 25 | 6 | 0 | 0 | 136 |
 
 ## Release assets
 
@@ -87,4 +77,4 @@ Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T08:36:18Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:49:30Z._
