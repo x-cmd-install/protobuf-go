@@ -38,22 +38,22 @@ Total: **253,188** lines of code across **630** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,372 · **Forks**: 483 · **Open issues**: 0 · **Contributors**: 70
+- **Stars**: 3,371 · **Forks**: 484 · **Open issues**: 0 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 32 · **Open PRs**: 8 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1305
+- **Releases**: 37 · **Merged PRs**: 32 · **Open PRs**: 9 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1305
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 26 | 6 | 0 | 0 | 26 |
-| last60d | 2026-10-14 | 1 | 32 | 7 | 0 | 0 | 36 |
-| 90d | 2026-09-14 | 1 | 32 | 7 | 0 | 0 | 43 |
-| last180d | 2026-06-16 | 2 | 32 | 8 | 0 | 0 | 53 |
-| 360d | 2025-12-18 | 2 | 32 | 8 | 0 | 0 | 63 |
-| last720d | 2024-12-23 | 13 | 32 | 8 | 0 | 0 | 142 |
+| 30d | 2026-11-14 | 0 | 26 | 7 | 0 | 0 | 26 |
+| last60d | 2026-10-15 | 1 | 32 | 8 | 0 | 0 | 36 |
+| 90d | 2026-09-15 | 1 | 32 | 8 | 0 | 0 | 43 |
+| last180d | 2026-06-17 | 2 | 32 | 9 | 0 | 0 | 53 |
+| 360d | 2025-12-19 | 2 | 32 | 9 | 0 | 0 | 63 |
+| last720d | 2024-12-24 | 12 | 32 | 9 | 0 | 0 | 138 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:40:36Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:05:04Z._
