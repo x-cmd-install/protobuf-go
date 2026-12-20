@@ -24,6 +24,16 @@ Total: **253,211** lines of code across **630** files in the top 5 languages.
 | Sh | 7 | 4 | 2 | 1 |
 | Markdown | 0 | 355 | 66 | 4 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.6 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **SAST** (0/10) — no SAST tool detected
+
 ## Source
 
 - **Upstream**: <https://github.com/protocolbuffers/protobuf-go>
@@ -38,22 +48,22 @@ Total: **253,211** lines of code across **630** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,372 · **Forks**: 487 · **Open issues**: 0 · **Contributors**: 70
+- **Stars**: 3,371 · **Forks**: 487 · **Open issues**: 0 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 33 · **Open PRs**: 15 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1306
+- **Releases**: 37 · **Merged PRs**: 33 · **Open PRs**: 16 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1306
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 25 | 11 | 0 | 0 | 27 |
-| last60d | 2026-10-20 | 1 | 33 | 14 | 0 | 0 | 37 |
-| 90d | 2026-09-20 | 1 | 33 | 14 | 0 | 0 | 44 |
-| last180d | 2026-06-22 | 2 | 33 | 15 | 0 | 0 | 54 |
-| 360d | 2025-12-24 | 2 | 33 | 15 | 0 | 0 | 64 |
-| last720d | 2024-12-29 | 12 | 33 | 15 | 0 | 0 | 139 |
+| 30d | 2026-11-20 | 0 | 25 | 12 | 0 | 0 | 23 |
+| last60d | 2026-10-21 | 0 | 33 | 15 | 0 | 0 | 37 |
+| 90d | 2026-09-21 | 1 | 33 | 15 | 0 | 0 | 44 |
+| last180d | 2026-06-23 | 2 | 33 | 16 | 0 | 0 | 54 |
+| 360d | 2025-12-25 | 2 | 33 | 16 | 0 | 0 | 64 |
+| last720d | 2024-12-30 | 12 | 33 | 16 | 0 | 0 | 139 |
 
 ## Release assets
 
@@ -77,4 +87,4 @@ Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:28:13Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:18:27Z._
