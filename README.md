@@ -22,7 +22,7 @@ Total: **253,211** lines of code across **630** files in the top 5 languages.
 | Protobuf | 9,002 | 1,653 | 1,734 | 133 |
 | Bash | 87 | 20 | 17 | 4 |
 | Sh | 7 | 4 | 2 | 1 |
-| Markdown | 0 | 355 | 66 | 4 |
+| Markdown | 0 | 357 | 66 | 4 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0-rc.1` (2026-08-10)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-23
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 3,371 · **Forks**: 487 · **Open issues**: 0 · **Contributors**: 70
+- **Stars**: 3,371 · **Forks**: 487 · **Open issues**: 678 · **Contributors**: 70
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 33 · **Open PRs**: 16 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1306
+- **Releases**: 37 · **Merged PRs**: 34 · **Open PRs**: 16 · **Closed issues**: 567 · **Open issues**: 111 · **Commits**: 1307
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 23 | 12 | 0 | 0 | 23 |
-| last60d | 2026-10-24 | 0 | 33 | 15 | 0 | 0 | 37 |
-| 90d | 2026-09-24 | 1 | 33 | 15 | 0 | 0 | 44 |
-| last180d | 2026-06-26 | 2 | 33 | 16 | 0 | 0 | 54 |
-| 360d | 2025-12-28 | 2 | 33 | 16 | 0 | 0 | 64 |
-| last720d | 2025-01-02 | 12 | 33 | 16 | 0 | 0 | 139 |
+| 30d | 2026-11-24 | 0 | 23 | 12 | 0 | 2 | 24 |
+| last60d | 2026-10-25 | 0 | 34 | 15 | 0 | 3 | 38 |
+| 90d | 2026-09-25 | 1 | 34 | 15 | 1 | 3 | 45 |
+| last180d | 2026-06-27 | 2 | 34 | 16 | 1 | 5 | 55 |
+| 360d | 2025-12-29 | 2 | 34 | 16 | 14 | 5 | 65 |
+| last720d | 2025-01-03 | 12 | 34 | 16 | 46 | 13 | 140 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:20:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:24:12Z._
