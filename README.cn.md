@@ -58,12 +58,12 @@ x install protobuf-go
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 23 | 12 | 0 | 2 | 24 |
-| last60d | 2026-10-26 | 0 | 34 | 15 | 0 | 3 | 38 |
-| 90d | 2026-09-26 | 1 | 34 | 15 | 1 | 3 | 45 |
-| last180d | 2026-06-28 | 2 | 34 | 16 | 1 | 5 | 55 |
-| 360d | 2025-12-30 | 2 | 34 | 16 | 14 | 5 | 65 |
-| last720d | 2025-01-04 | 12 | 34 | 16 | 46 | 13 | 140 |
+| 30d | 2026-11-26 | 0 | 23 | 12 | 0 | 2 | 24 |
+| last60d | 2026-10-27 | 0 | 34 | 15 | 0 | 3 | 38 |
+| 90d | 2026-09-27 | 1 | 34 | 15 | 1 | 3 | 45 |
+| last180d | 2026-06-29 | 2 | 34 | 16 | 1 | 5 | 55 |
+| 360d | 2025-12-31 | 2 | 34 | 16 | 14 | 5 | 65 |
+| last720d | 2025-01-05 | 12 | 34 | 16 | 46 | 13 | 140 |
 
 ## Release 资产
 
@@ -78,6 +78,17 @@ x install protobuf-go
 | [protoc-gen-go.v1.36.12.windows.amd64.zip](https://github.com/protocolbuffers/protobuf-go/releases/download/v1.36.12/protoc-gen-go.v1.36.12.windows.amd64.zip) | 2.1 MiB | `native/win/x64` |
 | [protoc-gen-go.v1.36.12.windows.arm64.zip](https://github.com/protocolbuffers/protobuf-go/releases/download/v1.36.12/protoc-gen-go.v1.36.12.windows.arm64.zip) | 1.8 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/protobuf-go) 上共有 **25** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.36.12` | ✅ latest |
+| Nix unstable | `1.36.12` | ✅ latest |
+| Alpine edge | `1.36.12` | ✅ latest |
+| openSUSE Tumbleweed | `1.34.2` | ⚠️ outdated |
+
 ## 改进这些数据
 
 protobuf-go 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `protobuf-go` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +98,4 @@ protobuf-go 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:27:25Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:14:16Z._
