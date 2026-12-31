@@ -14,11 +14,11 @@ x install protobuf-go
 
 ## Code insight
 
-Total: **253,211** lines of code across **630** files in the top 5 languages.
+Total: **253,230** lines of code across **630** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 244,115 | 16,936 | 29,986 | 488 |
+| Go | 244,134 | 16,936 | 29,987 | 488 |
 | Protobuf | 9,002 | 1,653 | 1,734 | 133 |
 | Bash | 87 | 20 | 17 | 4 |
 | Sh | 7 | 4 | 2 | 1 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.37.0-rc.1` (2026-08-10)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-30
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 34 · **Open PRs**: 17 · **Closed issues**: 567 · **Open issues**: 111 · **Commits**: 1307
+- **Releases**: 37 · **Merged PRs**: 35 · **Open PRs**: 17 · **Closed issues**: 567 · **Open issues**: 111 · **Commits**: 1308
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 22 | 13 | 0 | 2 | 13 |
-| last60d | 2026-10-31 | 0 | 34 | 16 | 0 | 3 | 36 |
-| 90d | 2026-10-01 | 1 | 34 | 16 | 1 | 3 | 45 |
-| last180d | 2026-07-03 | 2 | 34 | 17 | 1 | 5 | 55 |
-| 360d | 2026-01-04 | 2 | 34 | 17 | 14 | 5 | 63 |
-| last720d | 2025-01-09 | 11 | 34 | 17 | 42 | 13 | 133 |
+| 30d | 2026-12-01 | 0 | 18 | 13 | 0 | 1 | 14 |
+| last60d | 2026-11-01 | 0 | 35 | 16 | 0 | 3 | 37 |
+| 90d | 2026-10-02 | 1 | 35 | 16 | 1 | 3 | 46 |
+| last180d | 2026-07-04 | 2 | 35 | 17 | 1 | 5 | 56 |
+| 360d | 2026-01-05 | 2 | 35 | 17 | 14 | 5 | 64 |
+| last720d | 2025-01-10 | 11 | 35 | 17 | 42 | 13 | 133 |
 
 ## Release assets
 
@@ -78,17 +78,6 @@ Lowest-scoring checks:
 | [protoc-gen-go.v1.36.12.windows.amd64.zip](https://github.com/protocolbuffers/protobuf-go/releases/download/v1.36.12/protoc-gen-go.v1.36.12.windows.amd64.zip) | 2.1 MiB | `native/win/x64` |
 | [protoc-gen-go.v1.36.12.windows.arm64.zip](https://github.com/protocolbuffers/protobuf-go/releases/download/v1.36.12/protoc-gen-go.v1.36.12.windows.arm64.zip) | 1.8 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **25** distros on [repology.org](https://repology.org/project/protobuf-go). **10** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.36.12` | ✅ latest |
-| Nix unstable | `1.36.12` | ✅ latest |
-| Alpine edge | `1.36.12` | ✅ latest |
-| openSUSE Tumbleweed | `1.34.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `protobuf-go` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +87,4 @@ Install metadata for protobuf-go lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:50:17Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:50:56Z._
